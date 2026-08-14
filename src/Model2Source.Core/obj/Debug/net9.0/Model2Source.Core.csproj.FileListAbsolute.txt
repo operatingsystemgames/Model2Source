@@ -1,0 +1,15 @@
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.csproj.AssemblyReference.cache
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.AssemblyInfoInputs.cache
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.AssemblyInfo.cs
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.csproj.CoreCompileInputs.cache
+D:\CodeПапкаV2\src\Model2Source.Core\bin\Debug\net9.0\Model2Source.Core.deps.json
+D:\CodeПапкаV2\src\Model2Source.Core\bin\Debug\net9.0\Model2Source.Core.dll
+D:\CodeПапкаV2\src\Model2Source.Core\bin\Debug\net9.0\Model2Source.Core.pdb
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.dll
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\refint\Model2Source.Core.dll
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\Model2Source.Core.pdb
+D:\CodeПапкаV2\src\Model2Source.Core\obj\Debug\net9.0\ref\Model2Source.Core.dll
+D:\CodeПапкаV2\bin_test\Model2Source.Core.deps.json
+D:\CodeПапкаV2\bin_test\Model2Source.Core.dll
+D:\CodeПапкаV2\bin_test\Model2Source.Core.pdb
