@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/CMakeLists.txt
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/assimp.pc.in
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/cmake-modules/FindPkgMacros.cmake
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/cmake-modules/PrecompiledHeader.cmake
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/cmake-modules/assimp-plain-config.cmake.in
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/cmake-modules/cmake_uninstall.cmake.in
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/include/assimp/config.h.in
+D:/CodeПапкаV2/Model2SourceCpp/external/assimp/include/assimp/revision.h.in
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakePackageConfigHelpers.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckFunctionExists.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckIncludeFile.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckIncludeFileCXX.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CheckTypeSize.cmake
+D:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/WriteBasicConfigVersionFile.cmake

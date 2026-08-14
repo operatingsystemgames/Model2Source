@@ -1,0 +1,7 @@
+D:\CodeПапкаV2\Model2SourceCpp\src\cli\main.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\main.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\core\ModelConverter.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\ModelConverter.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\importer\ModelImporter.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\ModelImporter.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\exporter\SmdWriter.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\SmdWriter.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\qc\QcGenerator.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\QcGenerator.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\vtfcmd\VtfCmd.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\VtfCmd.obj
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp;D:\CodeПапкаV2\Model2SourceCpp\build\Model2SourceCpp.dir\Release\MdlCompiler.obj

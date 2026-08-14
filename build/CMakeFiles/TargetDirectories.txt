@@ -1,0 +1,16 @@
+D:/CodeПапкаV2/Model2SourceCpp/build/CMakeFiles/Model2SourceCpp.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/CMakeFiles/INSTALL.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/CMakeFiles/ALL_BUILD.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/CMakeFiles/ZERO_CHECK.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/CMakeFiles/uninstall.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/CMakeFiles/UpdateAssimpLibsDebugSymbolsAndDLLs.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/CMakeFiles/INSTALL.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/CMakeFiles/ALL_BUILD.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/contrib/zlib/CMakeFiles/zlibstatic.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/contrib/zlib/CMakeFiles/INSTALL.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/contrib/zlib/CMakeFiles/ALL_BUILD.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/code/CMakeFiles/assimp.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/code/CMakeFiles/INSTALL.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/test/CMakeFiles/unit.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/test/CMakeFiles/INSTALL.dir
+D:/CodeПапкаV2/Model2SourceCpp/build/external/assimp/test/headercheck/CMakeFiles/INSTALL.dir

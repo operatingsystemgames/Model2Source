@@ -1,0 +1,10 @@
+^D:\CODEПАПКАV2\MODEL2SOURCECPP\BUILD\CMAKEFILES\F00B65485060B49E61727EFB6F20D7E6\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/CodeПапкаV2/Model2SourceCpp -BD:/CodeПапкаV2/Model2SourceCpp/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/CodeПапкаV2/Model2SourceCpp/build/Model2SourceCpp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

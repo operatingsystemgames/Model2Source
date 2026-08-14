@@ -1,0 +1,121 @@
+cmake_minimum_required(VERSION 3.15)
+project(Model2SourceCpp)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Find required packages
+# OpenGL is optional for basic functionality
+find_package(OpenGL)
+
+# Use embedded Assimp
+set(ASSIMP_SOURCE_DIR "external/assimp")
+set(ASSIMP_INCLUDE_DIR "${ASSIMP_SOURCE_DIR}/include")
+set(ASSIMP_LIBRARY_DIR "${ASSIMP_SOURCE_DIR}/build/lib")
+
+# Add Assimp as a subproject
+add_subdirectory(${ASSIMP_SOURCE_DIR})
+
+# GLM is header-only, no need to find it
+set(GLM_INCLUDE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/src/include")
+
+# Include directories
+include_directories(
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/exporter
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/importer
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/qc
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/core
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/cli
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/vtfcmd
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/mdl
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/compiler
+    ${OPENAL_INCLUDE_DIR}
+    ${GLM_INCLUDE_DIR}
+    ${ASSIMP_INCLUDE_DIR}
+)
+
+# Source files
+set(SOURCE_FILES
+    src/cli/main.cpp
+    src/core/ModelConverter.cpp
+    src/importer/ModelImporter.cpp
+    src/exporter/SmdWriter.cpp
+    src/qc/QcGenerator.cpp
+    src/vtfcmd/VtfCmd.cpp
+    src/mdl/MdlCompiler.cpp
+)
+
+# Add executable
+add_executable(Model2SourceCpp ${SOURCE_FILES})
+
+# Link libraries
+target_link_libraries(Model2SourceCpp
+    ${OPENAL_LIBRARY}
+    ${GLM_LIBRARIES}
+    assimp::assimp
+)
+
+# Set output directory
+set_target_properties(Model2SourceCpp PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
+)
+
+# Enable C++17 features
+target_compile_features(Model2SourceCpp PRIVATE cxx_std_17)
+
+# Add compile definitions
+target_compile_definitions(Model2SourceCpp PRIVATE
+    ASSIMP_BUILD_NO_OWN_ZLIB
+    ASSIMP_BUILD_NO_C4D_IMPORTER
+    ASSIMP_BUILD_NO_3D_IMPORTER
+    ASSIMP_BUILD_NO_AC_IMPORTER
+    ASSIMP_BUILD_NO_AMF_IMPORTER
+    ASSIMP_BUILD_NO_ASE_IMPORTER
+    ASSIMP_BUILD_NO_ASSBIN_IMPORTER
+    ASSIMP_BUILD_NO_B3D_IMPORTER
+    ASSIMP_BUILD_NO_BLEND_IMPORTER
+    ASSIMP_BUILD_NO_BVH_IMPORTER
+    ASSIMP_BUILD_NO_COB_IMPORTER
+    ASSIMP_BUILD_NO_CSMS_IMPORTER
+    ASSIMP_BUILD_NO_DXF_IMPORTER
+    ASSIMP_BUILD_NO_FBX_IMPORTER
+    ASSIMP_BUILD_NO_GLTF_IMPORTER
+    ASSIMP_BUILD_NO_HMP_IMPORTER
+    ASSIMP_BUILD_NO_IFC_IMPORTER
+    ASSIMP_BUILD_NO_IRR_IMPORTER
+    ASSIMP_BUILD_NO_IRRMESH_IMPORTER
+    ASSIMP_BUILD_NO_LWO_IMPORTER
+    ASSIMP_BUILD_NO_LWS_IMPORTER
+    ASSIMP_BUILD_NO_M3D_IMPORTER
+    ASSIMP_BUILD_NO_MD2_IMPORTER
+    ASSIMP_BUILD_NO_MD3_IMPORTER
+    ASSIMP_BUILD_NO_MD5_IMPORTER
+    ASSIMP_BUILD_NO_MDC_IMPORTER
+    ASSIMP_BUILD_NO_MDL_IMPORTER
+    ASSIMP_BUILD_NO_MMD_IMPORTER
+    ASSIMP_BUILD_NO_MS3D_IMPORTER
+    ASSIMP_BUILD_NO_NDO_IMPORTER
+    ASSIMP_BUILD_NO_NFF_IMPORTER
+    ASSIMP_BUILD_NO_OBJ_IMPORTER
+    ASSIMP_BUILD_NO_OFF_IMPORTER
+    ASSIMP_BUILD_NO_OGRE_IMPORTER
+    ASSIMP_BUILD_NO_OPENGEX_IMPORTER
+    ASSIMP_BUILD_NO_PLY_IMPORTER
+    ASSIMP_BUILD_NO_Q3BSP_IMPORTER
+    ASSIMP_BUILD_NO_Q3D_IMPORTER
+    ASSIMP_BUILD_NO_RAW_IMPORTER
+    ASSIMP_BUILD_NO_SIB_IMPORTER
+    ASSIMP_BUILD_NO_SMD_IMPORTER
+    ASSIMP_BUILD_NO_STEP_IMPORTER
+    ASSIMP_BUILD_NO_STL_IMPORTER
+    ASSIMP_BUILD_NO_TERRAGEN_IMPORTER
+    ASSIMP_BUILD_NO_X_IMPORTER
+    ASSIMP_BUILD_NO_X3D_IMPORTER
+    ASSIMP_BUILD_NO_XGL_IMPORTER
+)
+
+# Install target
+install(TARGETS Model2SourceCpp
+    RUNTIME DESTINATION bin
+)

@@ -1,0 +1,87 @@
+﻿  Building Custom Rule D:/CodeПапкаV2/Model2SourceCpp/CMakeLists.txt
+  main.cpp
+  ModelConverter.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\include\ModelData.h(5,10): error C1083: Не удается открыть файл включение: glm/glm.hpp: No such file or directory,
+  (компиляция исходного файла "../src/cli/main.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\include\ModelData.h(5,10): error C1083: Не удается открыть файл включение: glm/glm.hpp: No such file or directory,
+  (компиляция исходного файла "../src/core/ModelConverter.cpp")
+  
+  ModelImporter.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\include\ModelData.h(5,10): error C1083: Не удается открыть файл включение: glm/glm.hpp: No such file or directory,
+  (компиляция исходного файла "../src/importer/ModelImporter.cpp")
+  
+  SmdWriter.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\include\ModelData.h(5,10): error C1083: Не удается открыть файл включение: glm/glm.hpp: No such file or directory,
+  (компиляция исходного файла "../src/exporter/SmdWriter.cpp")
+  
+  QcGenerator.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\qc\QcGenerator.cpp(73,14): error C2039: "cerr": не является членом "std".
+      D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\filesystem(37,1):
+       см. объявление "std"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\qc\QcGenerator.cpp(73,14): error C2065: cerr: необъявленный идентификатор
+  VtfCmd.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\vtfcmd\VtfCmd.cpp(8,10): error C1083: Не удается открыть файл включение: stb_image.h: No such file or directory,
+  MdlCompiler.cpp
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(29,54): error C2039: "map": не является членом "std".
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+      D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(31,1):
+       см. объявление "std"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(29,54): error C2061: синтаксическая ошибка: идентификатор "map"
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(30,37): error C2039: "map": не является членом "std".
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+      D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(31,1):
+       см. объявление "std"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(30,26): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(30,40): error C2143: синтаксическая ошибка: отсутствие "," перед "<"
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(31,37): error C2039: "map": не является членом "std".
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+      D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(31,1):
+       см. объявление "std"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(31,26): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(31,40): error C2143: синтаксическая ошибка: отсутствие "," перед "<"
+  (компиляция исходного файла "../src/mdl/MdlCompiler.cpp")
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(26,10): error C2660: Model2Source::MdlCompiler::ParseQcFile: функция не принимает 2 аргументов
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(29,10):
+       см. объявление "Model2Source::MdlCompiler::ParseQcFile"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(26,10):
+      при попытке сопоставить список аргументов "(const std::string, std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>>)"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(39,10): error C2660: Model2Source::MdlCompiler::ProcessSmdFiles: функция не принимает 2 аргументов
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(30,10):
+       см. объявление "Model2Source::MdlCompiler::ProcessSmdFiles"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(39,10):
+      при попытке сопоставить список аргументов "(std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>>, const std::string)"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(46,10): error C2660: Model2Source::MdlCompiler::GenerateMdlFile: функция не принимает 2 аргументов
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(31,10):
+       см. объявление "Model2Source::MdlCompiler::GenerateMdlFile"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(46,10):
+      при попытке сопоставить список аргументов "(std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>>, const std::string)"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(58,19): error C2511: bool Model2Source::MdlCompiler::ParseQcFile(const std::string &,std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>> &): перегруженная функция-член не найдена в "Model2Source::MdlCompiler"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(24,7):
+       см. объявление "Model2Source::MdlCompiler"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(98,19): error C2511: bool Model2Source::MdlCompiler::ProcessSmdFiles(const std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>> &,const std::string &): перегруженная функция-член не найдена в "Model2Source::MdlCompiler"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(24,7):
+       см. объявление "Model2Source::MdlCompiler"
+  
+D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.cpp(131,19): error C2511: bool Model2Source::MdlCompiler::GenerateMdlFile(const std::map<std::string,std::string,std::less<std::string>,std::allocator<std::pair<const std::string,std::string>>> &,const std::string &): перегруженная функция-член не найдена в "Model2Source::MdlCompiler"
+      D:\CodeПапкаV2\Model2SourceCpp\src\mdl\MdlCompiler.h(24,7):
+       см. объявление "Model2Source::MdlCompiler"
+  
+  Создание кода...
